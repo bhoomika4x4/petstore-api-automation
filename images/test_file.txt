@@ -1,0 +1,7 @@
+
+This is a sample text file created for API file upload testing.
+
+Purpose: To verify whether the Petstore image upload endpoint accepts non-image files.
+
+File type: TXT
+Expected behaviour: The API should reject unsupported file formats.
